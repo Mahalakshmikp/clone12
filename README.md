@@ -1,2 +1,0 @@
-# clone12
-remote
